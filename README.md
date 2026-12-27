@@ -1,81 +1,56 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&pause=1000&color=6E56CF&center=true&vCenter=true&width=600&lines=hey%2C+i'm+drew;CS+%40+University+of+Oregon;building+AI+%2B+Web3+agents;PayPal+%C2%B7+Zendesk+%C2%B7+hackathons" alt="typing animation" />
+# hey, i'm drew
 
-<br/>
+**software engineer + content creator**
 
-<img src="https://img.shields.io/badge/-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white" />
-<img src="https://img.shields.io/badge/-Zendesk-03363D?style=for-the-badge&logo=zendesk&logoColor=white" />
-<img src="https://img.shields.io/badge/-Ethereum-6E56CF?style=for-the-badge&logo=ethereum&logoColor=white" />
-<img src="https://img.shields.io/badge/-Solana-14F195?style=for-the-badge&logo=solana&logoColor=black" />
+[Portfolio](https://www.drewmanley.xyz) · [Instagram](https://www.instagram.com/drewisliving/) · [LinkedIn](https://www.linkedin.com/in/drewmanley/) · [X](https://x.com/drewbydoo05) · [Substack](https://drewisliving.substack.com)
 
-</div>
+### where i've worked
 
-<br/>
+<a href="https://www.paypal.com"><img src="assets/paypal.png" width="110" alt="PayPal"></a>
+<a href="https://www.zendesk.com"><img src="assets/zendesk.png" width="110" alt="Zendesk"></a>
+<a href="https://www.moonpay.com"><img src="assets/moonpay.png" width="110" alt="MoonPay"></a>
+<a href="https://www.raiinmaker.com"><img src="assets/raiinmaker.png" width="110" alt="Raiinmaker"></a>
+<a href="https://despark.io"><img src="assets/despark.png" width="110" alt="DeSpark"></a>
+<a href="https://www.oregonblockchain.org"><img src="assets/obg.png" width="110" alt="Oregon Blockchain Group"></a>
 
-## 🏦 what i'm up to
+### who i've partnered with
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<a href="https://www.moonpay.com"><img src="assets/moonpay.png" width="110" alt="MoonPay"></a>
+<a href="https://www.amazon.com"><img src="assets/amazon.png" width="110" alt="Amazon"></a>
+<a href="https://www.adobe.com"><img src="assets/adobe.png" width="110" alt="Adobe"></a>
+<a href="https://higgsfield.ai"><img src="assets/higgsfield.png" width="110" alt="Higgsfield"></a>
+<img src="assets/devmax.png" width="110" alt="Dev Max">
 
-**Payment Processing Intern** @ PayPal — Summer 2026 *(current)*
-Working on settlement systems. Built a Claude-driven observability pipeline that auto-generates Terraform and GraphQL queries for Datadog dashboards.
+### apps i've built
 
-**Machine Learning Engineer** @ Zendesk *(previous)*
-LLM evaluation and AI infra. Reworked the org's entire custom instructions evaluation methodology into a company-wide standard for agent workflow assessment.
+| <a href="https://apps.apple.com/us/app/decant-wine-scanner-cellar/id6827748559"><img src="assets/decant.png" width="110" alt="Decant"></a> | <a href="https://apps.apple.com/us/app/visits-travel-map/id6850721492"><img src="assets/visits.png" width="110" alt="Visits"></a> | <a href="https://apps.apple.com/us/app/jaw-jawline-tracker/id6833162568"><img src="assets/jaw.png" width="110" alt="JAW"></a> |
+|:---:|:---:|:---:|
+| scan a wine label, keep<br>your bottles in a 3D cellar | a travel map made<br>from your photo library | track your jawline<br>over time |
+| [App Store](https://apps.apple.com/us/app/decant-wine-scanner-cellar/id6827748559) | [App Store](https://apps.apple.com/us/app/visits-travel-map/id6850721492) | [App Store](https://apps.apple.com/us/app/jaw-jawline-tracker/id6833162568) |
 
-**Founder** @ OBG Consulting, Oregon Blockchain Group
-**Career Peer Educator** @ Mohr Career Services, Lundquist College of Business
+### hackathons i've won
 
-</td>
-<td width="40%" valign="top">
+🏆 **Best Use of World** · ETHGlobal<br>
+[Equitas](https://github.com/drewmanley16/equitas): food benefits as digital dollars that only work at approved stores
 
-```
-class Drew:
-    def __init__(self):
-        self.school = "University of Oregon"
-        self.role  = ["intern @ PayPal",
-                      "MLE @ Zendesk"]
-        self.focus = ["AI agents",
-                      "Web3", "dev tooling"]
+🥇 **1st place, Monad Hackathon** · University of Oregon<br>
+[Tapnad](https://github.com/drewmanley16/monad): tap your iPhone to pay in crypto, like Apple Pay
 
-    def ship(self):
-        return "hackathon #{n}"
-```
+🥇 **1st place, student track** · The Synthesis Hackathon<br>
+[Vigil](https://github.com/drewmanley16/vigil): holds scam transfers from an elderly person's wallet until family approves
 
-</td>
-</tr>
-</table>
+🥇 **1st place, Solana track** + 🥈 **2nd place, Polymarket track** · QuackHacks II<br>
+[Evergreen Capital](https://github.com/jhatch3/Evergreen-Capital): five AI analysts debate a bet, then vote on the trade
 
-<br/>
+### videos
 
-## 🛠️ stack
+10K+ followers · 2.5M+ impressions · [@drewisliving](https://www.instagram.com/drewisliving/)
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=ts,py,solidity,swift,go,terraform,graphql,react,nodejs,git" />
-</div>
-
-<br/>
-
-## 📊 the numbers
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</div>
-
-<br/>
-
-<div align="center">
-
-### 🌐 let's connect
-
-<a href="#"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/-Twitter%2FX-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="#"><img src="https://img.shields.io/badge/-Portfolio-6E56CF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-
-<br/><br/>
-<i>building at the intersection of AI and crypto, one hackathon at a time</i>
+<a href="https://www.instagram.com/drewisliving/reel/Db_HhHHhnQ7/"><img src="assets/v1.webp" width="150" alt="How to land a freshman year internship"></a>
+<a href="https://www.instagram.com/drewisliving/reel/DcCLkXJPaEK/"><img src="assets/v2.webp" width="150" alt="2027 internships are dropping early"></a>
+<a href="https://www.instagram.com/drewisliving/reel/DcCXFjION0d/"><img src="assets/v3.webp" width="150" alt="Getting cracked at system design"></a>
+<a href="https://www.instagram.com/drewisliving/reel/Db7kqg4uV5m/"><img src="assets/v4.webp" width="150" alt="32 new internships posted today"></a>
 
 </div>
